@@ -1,0 +1,9 @@
+authors = ["اhesam657-crypto1312"]
+description = "Fastly Compute Relay"
+language = "javascript"
+manifest_version = 3
+name = "fastly"
+service_id = ""
+
+[local_server.backends.origin_server]
+url = "https://game.frogiesarcade.com:2083"
